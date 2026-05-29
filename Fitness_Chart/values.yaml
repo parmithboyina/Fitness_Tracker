@@ -1,0 +1,9 @@
+replicaCount: 2
+
+image:
+  repository: parmith/fit
+  tag: "v1.0.0"
+
+service:
+  type: LoadBalancer
+  port: 80
